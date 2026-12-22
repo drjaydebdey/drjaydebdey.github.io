@@ -1,0 +1,49 @@
+# Your resume. Every section and entry is optional: delete what you do not need,
+# or copy an entry to add another one.
+#
+# Clickable links work in two ways:
+#   1. "url:" makes the title of an entry clickable.
+#   2. [text](https://address) works inside any summary, point or item.
+
+headline: Your job title or field
+summary: >-
+  Replace this with a short professional summary. Links work here too, for example
+  [your organisation](https://example.com).
+
+sections:
+  - title: Experience
+    entries:
+      - title: Job title
+        place: Organisation
+        url: https://example.com
+        dates: 2024 – present
+        points:
+          - Describe one result you achieved, with a [link to it](https://example.com).
+          - Describe a second result.
+      - title: Earlier job title
+        place: Earlier organisation
+        url: https://example.com
+        dates: 2021 – 2024
+        points:
+          - Describe what you were responsible for.
+
+  - title: Education
+    entries:
+      - title: Degree and subject
+        place: University
+        url: https://example.com
+        dates: 2017 – 2021
+        summary: Thesis title, with a [link to the thesis](https://example.com).
+
+  - title: Projects and publications
+    entries:
+      - title: Project or paper title
+        url: https://example.com
+        dates: "2025"
+        summary: One sentence on what it is and why it matters.
+
+  - title: Skills
+    items:
+      - "**Programming:** list languages and tools"
+      - "**Laboratory:** list methods and instruments"
+      - "**Languages:** list spoken languages"

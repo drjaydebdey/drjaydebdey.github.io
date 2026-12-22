@@ -1,0 +1,34 @@
+# Personal site
+
+GitHub Pages builds this site from the files here. Every edit or upload you commit is published automatically, usually within a few minutes.
+
+## Publish for the first time
+
+1. Open **Settings > Pages** in this repository.
+2. Under **Build and deployment**, choose **Deploy from a branch**, then `main` and `/ (root)`, and save.
+3. The same page shows the site's address once the first build finishes.
+
+## Change the content
+
+| To change | Do this |
+|---|---|
+| Name, photo, quote, social links | Edit `_data/profile.yml`. Upload the photo to `assets/images/`. |
+| Resume | Edit `_data/resume.yml`. |
+| Gallery | Upload photos to `assets/gallery/`. They appear automatically. Captions go in `_data/captions.yml`. |
+| Travel diary | Add a file to `_travel/`, copying `sample-trip.md`. |
+| Poetry | Add a file to `_poetry/`, copying `sample-poem.md`. |
+| Physics notes | Add a file to `_notes/`, copying `sample-note.md`, or upload a PDF to `assets/notes/`. |
+| Colours | Edit the top of the "Colours" block in `assets/css/style.css`. |
+
+To remove something, delete its file. Delete the sample files once you have your own.
+
+## Before you upload
+
+1. Everything in the repository is public, including its history. Leave out your home address, phone number and date of birth.
+2. Phone photos can contain the location where they were taken. Remove it before you upload.
+3. Resize photos to about 2000 pixels wide so pages load quickly. iPhone HEIC photos must be saved as JPG first.
+4. In `.yml` files, keep the spacing at the start of each line. Put text that contains a colon inside "quotes".
+
+## Preview on your computer (optional)
+
+Install Ruby, then run `bundle install` and `bundle exec jekyll serve` in this folder.

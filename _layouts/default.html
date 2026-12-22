@@ -1,0 +1,52 @@
+{%- assign p = site.data.profile -%}
+{%- assign section = page.section -%}
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: site.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title %}{{ page.title | escape }} – {% endif %}{{ p.name | escape }}</title>
+<meta name="description" content="{{ page.summary | default: site.description | strip_html | escape }}">
+<link rel="icon" href="{{ '/assets/images/favicon.svg' | relative_url }}" type="image/svg+xml">
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+{% if page.math %}<link rel="stylesheet" href="{{ '/assets/katex/katex.min.css' | relative_url }}">
+<script defer src="{{ '/assets/katex/katex.min.js' | relative_url }}"></script>
+<script defer src="{{ '/assets/katex/auto-render.min.js' | relative_url }}"></script>
+{% endif %}<script defer src="{{ '/assets/js/site.js' | relative_url }}"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+  <aside class="about" aria-label="About">
+    <h2 class="about-title">About</h2>
+    <img class="photo" src="{{ '/assets/images/' | append: p.photo | relative_url }}" alt="Photo of {{ p.name | escape }}" width="240" height="240">
+    <div class="intro">
+      <p class="name"><a href="{{ '/' | relative_url }}">{{ p.name | escape }}</a></p>
+      {% if p.about %}<div class="bio">{{ p.about | markdownify }}</div>{% endif %}
+    </div>
+    {% if p.quote %}<blockquote class="quote"><p>{{ p.quote | escape }}</p>{% if p.quote_author %}<cite>{{ p.quote_author | escape }}</cite>{% endif %}</blockquote>{% endif %}
+    <ul class="social">
+      {% for s in p.social %}{% if s.url and s.url != "" %}<li><a href="{{ s.url | escape }}" rel="me noopener"{% unless s.url contains 'mailto:' %} target="_blank"{% endunless %}>{{ s.name | escape }}</a></li>{% endif %}{% endfor %}
+    </ul>
+  </aside>
+  <div class="content">
+    <nav class="tabs" aria-label="Main">
+      <ul>
+        <li><a href="{{ '/' | relative_url }}"{% if section == 'resume' %} aria-current="page"{% endif %}>Resume</a></li>
+        <li><a href="{{ '/gallery/' | relative_url }}"{% if section == 'gallery' %} aria-current="page"{% endif %}>Gallery</a></li>
+        <li class="has-menu"><a href="{{ '/blogs/' | relative_url }}"{% if section == 'blogs' %} aria-current="page"{% endif %}>Blogs</a>
+          <ul class="menu">
+            <li><a href="{{ '/blogs/travel/' | relative_url }}">Travel diary</a></li>
+            <li><a href="{{ '/blogs/poetry/' | relative_url }}">Poetry</a></li>
+          </ul>
+        </li>
+        <li><a href="{{ '/notes/' | relative_url }}"{% if section == 'notes' %} aria-current="page"{% endif %}><span class="wide">Physics notes</span><span class="narrow">Notes</span></a></li>
+      </ul>
+    </nav>
+    <main id="main">
+{{ content }}
+    </main>
+  </div>
+</div>
+</body>
+</html>

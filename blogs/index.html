@@ -1,0 +1,10 @@
+---
+layout: default
+title: Blogs
+section: blogs
+---
+<h1>Blogs</h1>
+<section><h2><a href="{{ '/blogs/travel/' | relative_url }}">Travel diary</a></h2>
+{% include post-list.html posts=site.travel empty="No travel entries yet." %}</section>
+<section><h2><a href="{{ '/blogs/poetry/' | relative_url }}">Poetry</a></h2>
+{% include post-list.html posts=site.poetry empty="No poems yet." %}</section>

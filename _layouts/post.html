@@ -1,0 +1,16 @@
+---
+layout: default
+---
+<article class="post{% if page.poem %} poem{% endif %}">
+  <header>
+    {% if page.collection == 'travel' %}<a class="back" href="{{ '/blogs/travel/' | relative_url }}">Travel diary</a>
+    {% elsif page.collection == 'poetry' %}<a class="back" href="{{ '/blogs/poetry/' | relative_url }}">Poetry</a>
+    {% else %}<a class="back" href="{{ '/notes/' | relative_url }}">Physics notes</a>{% endif %}
+    <h1>{{ page.title | escape }}</h1>
+    <p class="meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time>{% if page.place %}, {{ page.place | escape }}{% endif %}</p>
+  </header>
+  {% if page.cover %}<img class="cover" src="{{ page.cover | relative_url }}" alt="">{% endif %}
+  <div class="prose">
+{{ content }}
+  </div>
+</article>

@@ -1,0 +1,1 @@
+Upload PDF notes to this folder. They appear on the Physics notes page automatically.

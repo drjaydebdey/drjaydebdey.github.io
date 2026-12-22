@@ -1,0 +1,33 @@
+---
+layout: default
+title: Resume
+section: resume
+---
+{%- assign r = site.data.resume -%}
+<div class="resume">
+<header class="page-head">
+  <div>
+    <h1>Resume</h1>
+    <p class="print-name">{{ site.data.profile.name | escape }}</p>
+    {% if r.headline %}<p class="headline">{{ r.headline | escape }}</p>{% endif %}
+  </div>
+  <button class="button" type="button" data-print>Save as PDF</button>
+</header>
+{% if r.summary %}<div class="summary">{{ r.summary | markdownify }}</div>{% endif %}
+{% for s in r.sections %}
+<section>
+  <h2>{{ s.title | escape }}</h2>
+  {% for e in s.entries %}
+  <div class="entry">
+    <p class="dates">{{ e.dates | escape }}</p>
+    <div>
+      <h3>{% if e.url %}<a href="{{ e.url | escape }}" target="_blank" rel="noopener">{{ e.title | escape }}{% if e.place %}, {{ e.place | escape }}{% endif %}</a>{% else %}{{ e.title | escape }}{% if e.place %}, {{ e.place | escape }}{% endif %}{% endif %}</h3>
+      {% if e.summary %}{{ e.summary | markdownify }}{% endif %}
+      {% if e.points %}<ul>{% for x in e.points %}<li>{{ x | markdownify | remove: '<p>' | remove: '</p>' }}</li>{% endfor %}</ul>{% endif %}
+    </div>
+  </div>
+  {% endfor %}
+  {% if s.items %}<ul class="items">{% for x in s.items %}<li>{{ x | markdownify | remove: '<p>' | remove: '</p>' }}</li>{% endfor %}</ul>{% endif %}
+</section>
+{% endfor %}
+</div>

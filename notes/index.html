@@ -1,0 +1,12 @@
+---
+layout: default
+title: Physics notes
+section: notes
+---
+<h1>Physics notes</h1>
+{% include post-list.html posts=site.notes empty="No written notes yet." %}
+{%- assign count = 0 -%}
+{% for f in site.static_files %}{% assign ext = f.extname | downcase %}{% if f.path contains '/assets/notes/' and ext == '.pdf' %}{% if count == 0 %}
+<section><h2>PDF notes</h2><ul class="list">{% endif %}{% assign count = count | plus: 1 %}
+  <li><a href="{{ f.path | relative_url }}" target="_blank" rel="noopener">{{ f.basename | replace: '-', ' ' | replace: '_', ' ' | escape }}</a> <span class="meta">PDF</span></li>{% endif %}{% endfor %}
+{% if count > 0 %}</ul></section>{% endif %}

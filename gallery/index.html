@@ -1,0 +1,18 @@
+---
+layout: default
+title: Gallery
+section: gallery
+---
+<h1>Gallery</h1>
+{%- assign types = ".jpg,.jpeg,.png,.webp,.gif,.avif,.svg" | split: "," -%}
+{%- assign count = 0 %}
+<ul class="grid">
+{% for f in site.static_files %}{% if f.path contains '/assets/gallery/' %}{% assign ext = f.extname | downcase %}{% if types contains ext %}{% assign count = count | plus: 1 %}{% assign cap = site.data.captions[f.name] %}
+  <li><a href="{{ f.path | relative_url }}" data-photo data-caption="{{ cap | escape }}"><img src="{{ f.path | relative_url }}" alt="{{ cap | default: 'Photo' | escape }}" loading="lazy">{% if cap %}<span>{{ cap | escape }}</span>{% endif %}</a></li>{% endif %}{% endif %}{% endfor %}
+</ul>
+{% if count == 0 %}<p class="empty">No photos yet. Upload image files to assets/gallery/.</p>{% endif %}
+<dialog class="viewer" aria-label="Photo viewer">
+  <img alt="">
+  <p></p>
+  <div class="controls"><button type="button" data-step="-1">Previous</button><button type="button" data-step="1">Next</button><button type="button" data-close>Close</button></div>
+</dialog>

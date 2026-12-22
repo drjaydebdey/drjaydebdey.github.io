@@ -1,0 +1,27 @@
+# Site-wide settings. Personal details are in _data/profile.yml.
+title: Jaydeb
+description: Personal and professional site of Jaydeb
+lang: en
+
+collections:
+  travel:
+    output: true
+    permalink: /blogs/travel/:name/
+  poetry:
+    output: true
+    permalink: /blogs/poetry/:name/
+  notes:
+    output: true
+    permalink: /notes/:name/
+
+defaults:
+  - scope: { path: "", type: travel }
+    values: { layout: post, section: blogs }
+  - scope: { path: "", type: poetry }
+    values: { layout: post, section: blogs, poem: true }
+  - scope: { path: "", type: notes }
+    values: { layout: post, section: notes, math: true }
+
+future: true
+markdown: kramdown
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]

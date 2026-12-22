@@ -1,0 +1,20 @@
+# The "About" panel shown on every page.
+name: Jaydeb
+about: Replace this line with one or two sentences about yourself.
+
+# Upload a photo to assets/images/ and put its file name here.
+photo: photo-placeholder.svg
+
+quote: Replace this with a quote you like.
+quote_author: Author name
+
+# Add, remove or reorder links. A link with an empty url is hidden.
+social:
+  - name: LinkedIn
+    url: https://www.linkedin.com/in/your-username
+  - name: GitHub
+    url: https://github.com/your-username
+  - name: Instagram
+    url: https://www.instagram.com/your-username
+  - name: Email
+    url: mailto:you@example.com

@@ -1,0 +1,159 @@
+/* Fonts are stored in assets/fonts, so nothing loads from other sites. */
+@font-face{font-family:'Alegreya';font-weight:500;font-style:normal;font-display:swap;src:url(../fonts/alegreya-latin-ext-500-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Alegreya';font-weight:500;font-style:normal;font-display:swap;src:url(../fonts/alegreya-latin-500-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Alegreya';font-weight:700;font-style:normal;font-display:swap;src:url(../fonts/alegreya-latin-ext-700-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Alegreya';font-weight:700;font-style:normal;font-display:swap;src:url(../fonts/alegreya-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Alegreya';font-weight:500;font-style:italic;font-display:swap;src:url(../fonts/alegreya-latin-ext-500-italic.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Alegreya';font-weight:500;font-style:italic;font-display:swap;src:url(../fonts/alegreya-latin-500-italic.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Alegreya Sans';font-weight:400;font-style:normal;font-display:swap;src:url(../fonts/alegreya-sans-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Alegreya Sans';font-weight:400;font-style:normal;font-display:swap;src:url(../fonts/alegreya-sans-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Alegreya Sans';font-weight:700;font-style:normal;font-display:swap;src:url(../fonts/alegreya-sans-latin-ext-700-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Alegreya Sans';font-weight:700;font-style:normal;font-display:swap;src:url(../fonts/alegreya-sans-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Alegreya Sans';font-weight:400;font-style:italic;font-display:swap;src:url(../fonts/alegreya-sans-latin-ext-400-italic.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Alegreya Sans';font-weight:400;font-style:italic;font-display:swap;src:url(../fonts/alegreya-sans-latin-400-italic.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+/* Colours: change these to restyle the whole site. */
+:root{
+  --ink:#1b2140; --muted:#5a6285; --paper:#fbfcff; --rule:#d5dbef;
+  --accent:#22318a; --panel:#22318a; --panel-ink:#fff; --panel-muted:#c9d3f2;
+  --display:'Alegreya',Georgia,serif; --text:'Alegreya Sans',system-ui,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root{
+  --ink:#e6e9f7; --muted:#a3acd0; --paper:#11152a; --rule:#2e3660;
+  --accent:#a9b8ff; --panel:#1b2563; color-scheme:dark;
+}}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.125rem/1.55 var(--text)}
+img{max-width:100%;height:auto}
+a{color:var(--accent);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px;border-radius:2px}
+h1,h2,h3{font-family:var(--display);line-height:1.15;text-wrap:balance;margin:0}
+h1{font-size:clamp(2.1rem,1.6rem + 2vw,3rem);font-weight:700}
+h2{font-size:1.6rem;font-weight:700}
+h3{font-size:1.2rem;font-weight:700}
+p{margin:0 0 .8em}
+ul{padding-left:1.1em}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:1rem;top:1rem;z-index:20;background:var(--paper);padding:.5rem 1rem}
+.meta{color:var(--muted);font-size:1rem}
+
+/* About panel */
+.about{background:var(--panel);color:var(--panel-ink);padding:1.25rem;display:grid;grid-template-columns:88px minmax(0,1fr);gap:1rem;align-items:center}
+.about a{color:inherit}
+.about-title{display:none}
+.photo{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px;display:block}
+.name{font:700 1.8rem/1.1 var(--display);margin:0 0 .25rem}
+.name a{text-decoration:none}
+.bio{color:var(--panel-muted);line-height:1.4}
+.bio p{margin:0}
+.quote,.social{grid-column:1/-1;margin:0}
+.quote p{font:italic 500 1.2rem/1.4 var(--display);margin:0}
+.quote cite{font-style:normal;color:var(--panel-muted);font-size:1rem}
+.social{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:0 1.25rem}
+.social a{display:inline-block;padding:.55rem 0}
+
+/* Tabs */
+.tabs{position:sticky;top:0;z-index:10;background:var(--paper);border-bottom:1px solid var(--rule)}
+.tabs ul{list-style:none;margin:0;padding:0}
+.tabs>ul{display:flex}
+.tabs>ul>li{flex:1;position:relative}
+.tabs a{display:block;color:var(--ink);text-decoration:none;white-space:nowrap}
+.tabs>ul>li>a{padding:.85rem .25rem;text-align:center;border-bottom:3px solid transparent}
+.tabs>ul>li>a:hover{color:var(--accent)}
+.tabs>ul>li>a[aria-current]{color:var(--accent);font-weight:700;border-color:var(--accent)}
+.tabs :focus-visible{outline-offset:-3px}
+.menu{display:none}
+.wide{display:none}
+
+main{padding:1.75rem 1.25rem 4rem;max-width:62rem}
+main>section,.resume section{margin-top:2.5rem}
+
+/* Resume */
+.page-head{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;align-items:flex-start}
+.headline{font-size:1.25rem;color:var(--muted);margin:.3rem 0 0}
+.print-name{display:none}
+.summary{max-width:65ch;margin-top:1.25rem;font-size:1.2rem}
+.button,.controls button{font:700 1rem var(--text);color:var(--accent);background:none;border:1px solid currentColor;border-radius:6px;padding:.65rem 1rem;cursor:pointer}
+.button:hover{background:var(--accent);color:var(--paper)}
+.resume h2{padding-bottom:.4rem;border-bottom:1px solid var(--rule)}
+.entry{margin-top:1.25rem}
+.entry .dates{color:var(--muted);margin:0}
+.entry p,.entry li,.items li{max-width:65ch}
+.entry ul{margin:.4rem 0 0}
+.entry h3+p{margin-top:.3rem}
+.items{list-style:none;padding:0;margin:1rem 0 0}
+.items li{margin-bottom:.35rem}
+
+/* Lists of posts and notes */
+.list{list-style:none;padding:0;margin:1rem 0 0;max-width:46rem}
+.list li{padding:1rem 0;border-bottom:1px solid var(--rule)}
+.list a{font:700 1.3rem/1.25 var(--display);display:block;padding:.15rem 0}
+.list p{margin:.3rem 0 0}
+.empty{color:var(--muted);margin-top:1rem}
+
+/* Posts */
+.back{display:inline-block;padding:.3rem 0;margin-bottom:.6rem}
+.post .meta{margin:.5rem 0 1.75rem}
+.prose{max-width:65ch;overflow-wrap:break-word}
+.prose h2,.prose h3{margin:1.8em 0 .5em}
+.prose img,.cover{border-radius:6px}
+.prose table{display:block;overflow-x:auto;border-collapse:collapse;margin:1.5rem 0}
+.prose th,.prose td{text-align:left;padding:.45rem 1.5rem .45rem 0;border-bottom:1px solid var(--rule)}
+.prose pre{overflow-x:auto}
+.poem .prose p{font:500 1.35rem/1.65 var(--display);white-space:pre-line;margin-bottom:1.5em}
+.katex-display{overflow-x:auto;overflow-y:hidden;padding:.25rem 0}
+
+/* Gallery */
+.grid{list-style:none;margin:1.5rem 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}
+.grid a{display:block;text-decoration:none;color:var(--muted)}
+.grid img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px}
+.grid span{display:block;padding:.35rem 0;font-size:1rem;line-height:1.3}
+.viewer{border:0;padding:1rem;margin:auto;max-width:96vw;max-height:96dvh;background:var(--paper);color:var(--ink);border-radius:8px}
+.viewer::backdrop{background:rgb(8 10 26/.85)}
+.viewer img{display:block;margin:auto;max-width:100%;max-height:74dvh}
+.viewer p{margin:.6rem 0;text-align:center}
+.viewer p:empty{display:none}
+.controls{display:flex;justify-content:center;gap:.5rem;margin-top:.75rem}
+
+@media (min-width:640px){
+  .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+  .entry{display:grid;grid-template-columns:9rem minmax(0,1fr);gap:1.5rem}
+  .wide{display:inline}.narrow{display:none}
+}
+@media (min-width:960px){
+  .shell{display:grid;grid-template-columns:18rem minmax(0,1fr);min-height:100vh}
+  .about{display:flex;flex-direction:column;align-items:stretch;gap:1.5rem;padding:2rem 1.75rem;position:sticky;top:0;height:100vh;overflow-y:auto}
+  .about>*{flex-shrink:0}
+  .about-title{display:block;padding-bottom:.6rem;border-bottom:1px solid rgb(255 255 255/.3)}
+  .name{font-size:2.3rem}
+  .social{flex-direction:column}
+  .social a{padding:.3rem 0}
+  .tabs{padding:0 3rem}
+  .tabs>ul>li{flex:none;margin-right:2.5rem}
+  .tabs>ul>li>a{padding:1.4rem 0 1.1rem;font-size:1.2rem}
+  .has-menu:hover .menu,.has-menu:focus-within .menu{display:block}
+  .menu{position:absolute;top:100%;left:-1rem;background:var(--paper);border:1px solid var(--rule);border-radius:0 0 6px 6px;padding:.4rem 0!important;box-shadow:0 8px 20px rgb(8 10 26/.12)}
+  .menu a{padding:.5rem 1rem}
+  .menu a:hover{color:var(--accent);text-decoration:underline}
+  main{padding:2.75rem 3rem 5rem}
+}
+
+/* "Save as PDF" prints only the resume; its links stay clickable. */
+@media print{
+  :root{--ink:#111;--muted:#444;--paper:#fff;--rule:#bbb;--accent:#22318a;color-scheme:light}
+  @page{margin:16mm}
+  body{font-size:10.5pt}
+  .about,.tabs,.button,.skip{display:none!important}
+  .shell{display:block}
+  main{padding:0;max-width:none}
+  .resume h1{display:none}
+  .print-name{display:block;font:700 24pt/1.1 var(--display);margin:0}
+  .headline,.summary{font-size:12pt}
+  .resume section{margin-top:14pt}
+  .resume h2{font-size:14pt;break-after:avoid}
+  h3{font-size:11.5pt}
+  .entry{display:grid;grid-template-columns:30mm 1fr;gap:5mm;margin-top:8pt;break-inside:avoid}
+}

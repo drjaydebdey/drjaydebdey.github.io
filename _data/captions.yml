@@ -1,0 +1,4 @@
+# Optional gallery captions. Write the exact file name, a colon, then the caption.
+# Photos without a line here still appear, just without a caption.
+"sample-1.svg": Sample photo 1
+"sample-2.svg": Sample photo 2
