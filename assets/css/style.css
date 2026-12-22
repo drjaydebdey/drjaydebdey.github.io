@@ -59,9 +59,9 @@ ul{padding-left:1.1em}
 .tabs{position:sticky;top:0;z-index:10;background:var(--paper);border-bottom:1px solid var(--rule)}
 .tabs ul{list-style:none;margin:0;padding:0}
 .tabs>ul{display:flex}
-.tabs>ul>li{flex:1;position:relative}
+.tabs>ul>li{flex:auto;position:relative}
 .tabs a{display:block;color:var(--ink);text-decoration:none;white-space:nowrap}
-.tabs>ul>li>a{padding:.85rem .25rem;text-align:center;border-bottom:3px solid transparent}
+.tabs>ul>li>a{font-size:clamp(.95rem,4.4vw,1.125rem);padding:.85rem .2rem;text-align:center;border-bottom:3px solid transparent}
 .tabs>ul>li>a:hover{color:var(--accent)}
 .tabs>ul>li>a[aria-current]{color:var(--accent);font-weight:700;border-color:var(--accent)}
 .tabs :focus-visible{outline-offset:-3px}
@@ -93,6 +93,15 @@ main>section,.resume section{margin-top:2.5rem}
 .list a{font:700 1.3rem/1.25 var(--display);display:block;padding:.15rem 0}
 .list p{margin:.3rem 0 0}
 .empty{color:var(--muted);margin-top:1rem}
+
+/* Publications */
+.profiles,.links{display:flex;flex-wrap:wrap;gap:0 1.25rem}
+.profiles{margin:.75rem 0 0}
+.profiles a{padding:.3rem 0}
+.list.pubs{max-width:52rem;margin-top:0}
+.pubs h3{font-size:1.3rem;line-height:1.25}
+.pubs h3 a{display:inline;padding:0;font:inherit}
+.pubs .links a{font:400 1rem var(--text);padding:.3rem 0}
 
 /* Posts */
 .back{display:inline-block;padding:.3rem 0;margin-bottom:.6rem}

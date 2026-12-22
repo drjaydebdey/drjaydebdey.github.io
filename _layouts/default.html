@@ -33,6 +33,7 @@
     <nav class="tabs" aria-label="Main">
       <ul>
         <li><a href="{{ '/' | relative_url }}"{% if section == 'resume' %} aria-current="page"{% endif %}>Resume</a></li>
+        <li><a href="{{ '/publications/' | relative_url }}"{% if section == 'publications' %} aria-current="page"{% endif %}>Publications</a></li>
         <li><a href="{{ '/gallery/' | relative_url }}"{% if section == 'gallery' %} aria-current="page"{% endif %}>Gallery</a></li>
         <li class="has-menu"><a href="{{ '/blogs/' | relative_url }}"{% if section == 'blogs' %} aria-current="page"{% endif %}>Blogs</a>
           <ul class="menu">

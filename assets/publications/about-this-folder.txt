@@ -1,0 +1,1 @@
+Upload publication PDFs to this folder, then write the file name after pdf: in _data/publications.yml. Check that the publisher allows it first.

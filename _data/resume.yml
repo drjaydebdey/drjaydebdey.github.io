@@ -35,9 +35,9 @@ sections:
         dates: 2017 – 2021
         summary: Thesis title, with a [link to the thesis](https://example.com).
 
-  - title: Projects and publications
+  - title: Projects
     entries:
-      - title: Project or paper title
+      - title: Project title
         url: https://example.com
         dates: "2025"
         summary: One sentence on what it is and why it matters.

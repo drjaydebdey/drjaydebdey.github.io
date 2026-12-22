@@ -1,13 +1,13 @@
 // Resume: "Save as PDF" opens the browser's print window.
 document.querySelector('[data-print]')?.addEventListener('click', () => window.print());
 
-// Notes: draw equations.
+// Notes and publications: draw equations.
 if (window.renderMathInElement) {
   renderMathInElement(document.getElementById('main'), {
     delimiters: [
       { left: '\\[', right: '\\]', display: true },
       { left: '\\(', right: '\\)', display: false },
-      { left: '$$', right: '$$', display: true },
+      { left: '$$', right: '$$', display: false },
     ],
   });
 }

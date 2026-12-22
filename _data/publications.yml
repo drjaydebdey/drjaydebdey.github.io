@@ -1,0 +1,29 @@
+# Scientific publications. Copy an entry to add another one.
+# The page sorts them by year, newest first. Only title and year are required.
+
+# Your name exactly as it appears in the author lists. It is shown in bold.
+highlight: Your Name
+
+# Optional links to your full profiles. A link with an empty url is hidden.
+profiles:
+  - name: Google Scholar
+    url: https://scholar.google.com
+  - name: ORCID
+    url: https://orcid.org
+
+entries:
+  - title: "Sample article title"
+    authors: Your Name, First Coauthor, Second Coauthor
+    venue: Journal name
+    details: 12, 345–350          # volume, pages or article number
+    year: 2026
+    doi: ""                       # for example 10.1000/xyz123
+    arxiv: ""                     # for example 2401.01234
+    pdf: ""                       # file name in assets/publications/
+    url: https://example.com      # any other link
+
+  - title: "Sample conference paper, with an equation such as $$E = mc^2$$"
+    authors: First Coauthor, Your Name
+    venue: Conference name
+    year: 2025
+    url: https://example.com

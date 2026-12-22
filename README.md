@@ -14,6 +14,7 @@ GitHub Pages builds this site from the files here. Every edit or upload you comm
 |---|---|
 | Name, photo, quote, social links | Edit `_data/profile.yml`. Upload the photo to `assets/images/`. |
 | Resume | Edit `_data/resume.yml`. |
+| Publications | Edit `_data/publications.yml`. PDFs go in `assets/publications/`. |
 | Gallery | Upload photos to `assets/gallery/`. They appear automatically. Captions go in `_data/captions.yml`. |
 | Travel diary | Add a file to `_travel/`, copying `sample-trip.md`. |
 | Poetry | Add a file to `_poetry/`, copying `sample-poem.md`. |
