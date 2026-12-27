@@ -6,7 +6,7 @@
 #   2. [text](https://address) works inside any summary, point or item.
 # <sub>2</sub> makes a subscript and <sup>55</sup> makes a superscript.
 
-headline: Doctoral Researcher in Physics, M.Sc.
+headline: Ph.D. in Physics
 summary: >-
   Research on the low-temperature magnetic structure of nanolaminated Mn<sub>2</sub>GaC
   MAX phase thin films, studied by nuclear magnetic resonance (NMR).
@@ -17,8 +17,10 @@ sections:
       - title: Ph.D. in Physics
         place: Institute of Physics, Polish Academy of Sciences, Warsaw, Poland
         url: https://www.ifpan.edu.pl
-        dates: 2020 – present
+        dates: 2020 – 2025
         summary: NMR Lab, Division of Physics of Magnetism
+        points:
+          - "Thesis: [Magnetic order in nanolaminated MAX phases based on Mn<sub>2</sub>GaC - an NMR study](https://www.ifpan.edu.pl/en/activities/doctoral-dissertations/2025/jaydeb-dey.html)"
       - title: M.Sc. in Physics
         place: SRM Institute of Science and Technology, Tamil Nadu, India
         url: https://www.srmist.edu.in
@@ -41,12 +43,12 @@ sections:
       - title: Doctoral Researcher
         place: Division of Physics of Magnetism, Institute of Physics, Polish Academy of Sciences
         url: https://www.ifpan.edu.pl
-        dates: 2020 – present
+        dates: 2020 – 2025
         summary: "**Project:** Magnetic structure of Mn<sub>2</sub>GaC nanolaminated MAX phase thin film: NMR study"
         points:
           - "Supervisor: Dr. hab. Marek Wojcik"
-          - Determining the low-temperature magnetic structure of nanolaminated Mn<sub>2</sub>GaC, an M<sub>n+1</sub>AX<sub>n</sub> (MAX) phase thin film, by nuclear magnetic resonance.
-          - Providing a magnetic structural model for the Mn<sub>2</sub>GaC MAX phase.
+          - Determined the low-temperature magnetic structure of nanolaminated Mn<sub>2</sub>GaC, an M<sub>n+1</sub>AX<sub>n</sub> (MAX) phase thin film, by nuclear magnetic resonance.
+          - Provided a magnetic structural model for the Mn<sub>2</sub>GaC MAX phase.
       - title: Master Student
         place: Department of Physics, SRM Institute of Science and Technology
         url: https://www.srmist.edu.in
@@ -57,9 +59,11 @@ sections:
           - Studied the ferromagnetic properties of ultrathin as-deposited and annealed TaO<sub>x</sub>/CoFeB/Ta.
           - Characterization techniques included X-ray diffraction, scanning electron microscopy, vibrating sample magnetometry and atomic force microscopy.
 
-  # This section is filled in from _data/publications.yml.
-  - title: Publications
-    publications: true
+  # These two sections are filled in from _data/publications.yml.
+  - title: Journal articles
+    publications: journal
+  - title: Conference papers
+    publications: conference
 
   - title: Conferences and workshops
     entries:

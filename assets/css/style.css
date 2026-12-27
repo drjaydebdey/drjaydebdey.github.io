@@ -37,7 +37,7 @@ h3{font-size:1.2rem;font-weight:700}
 p{margin:0 0 .8em}
 ul{padding-left:1.1em}
 sub,sup{font-size:.72em;line-height:0;font-variant-numeric:lining-nums}
-a sub,a sup{display:inline-block;line-height:1;margin-bottom:-.3em}
+a:has(sub){text-underline-offset:.32em}
 .skip{position:absolute;left:-999px}
 .skip:focus{left:1rem;top:1rem;z-index:20;background:var(--paper);padding:.5rem 1rem}
 .meta{color:var(--muted);font-size:1rem}
@@ -106,6 +106,14 @@ main>section,.resume section{margin-top:2.5rem}
 .pubs h3 a{display:inline;padding:0;font:inherit}
 .pubs .links a{font:400 1rem var(--text);padding:.3rem 0}
 
+/* Citation metrics box */
+.metrics{border:1px solid var(--rule);border-radius:8px;padding:1rem 1.25rem;display:flex;flex-wrap:wrap;gap:.75rem 2rem;width:100%}
+.metrics dl{display:flex;gap:1.5rem;margin:.35rem 0 0}
+.metrics dl div{display:flex;flex-direction:column-reverse}
+.metrics dt{color:var(--muted);font-size:1rem;line-height:1.3}
+.metrics dd{margin:0;font:700 2rem/1.1 var(--display);font-variant-numeric:lining-nums}
+.metrics p{flex-basis:100%;margin:0;color:var(--muted);font-size:.95rem}
+
 /* Posts */
 .back{display:inline-block;padding:.3rem 0;margin-bottom:.6rem}
 .post .meta{margin:.5rem 0 1.75rem}
@@ -133,6 +141,7 @@ main>section,.resume section{margin-top:2.5rem}
 @media (min-width:640px){
   .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
   .entry{display:grid;grid-template-columns:9rem minmax(0,1fr);gap:1.5rem}
+  .metrics{width:auto;max-width:24rem}
   .wide{display:inline}.narrow{display:none}
 }
 @media (min-width:960px){

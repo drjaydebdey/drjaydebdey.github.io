@@ -5,25 +5,38 @@ section: publications
 math: true
 ---
 {%- assign d = site.data.publications -%}
-{%- assign years = d.entries | group_by: "year" | sort: "name" | reverse -%}
-<h1>Publications</h1>
-<p class="profiles">{% for x in d.profiles %}{% if x.url and x.url != "" %}<a href="{{ x.url | escape }}" target="_blank" rel="noopener">{{ x.name | escape }}</a> {% endif %}{% endfor %}</p>
-{% for y in years %}
+<header class="page-head">
+  <div>
+    <h1>Publications</h1>
+    <p class="profiles">{% for x in d.profiles %}{% if x.url and x.url != "" %}<a href="{{ x.url | escape }}" target="_blank" rel="noopener">{{ x.name | escape }}</a> {% endif %}{% endfor %}</p>
+  </div>
+  {% if d.metrics.sources %}<aside class="metrics" aria-label="Citation metrics">
+    {% for m in d.metrics.sources %}<div>
+      <a href="{{ m.url | escape }}" target="_blank" rel="noopener">{{ m.name | escape }}</a>
+      {% if m.citations != "" or m.h_index != "" %}<dl>
+        {% if m.citations != "" %}<div><dt>Citations</dt><dd>{{ m.citations | escape }}</dd></div>{% endif %}
+        {% if m.h_index != "" %}<div><dt>h-index</dt><dd>{{ m.h_index | escape }}</dd></div>{% endif %}
+      </dl>{% endif %}
+    </div>
+    {% endfor %}{% if d.metrics.updated %}<p>Updated {{ d.metrics.updated | escape }}</p>{% endif %}
+  </aside>{% endif %}
+</header>
+{% assign types = "journal:Journal articles,conference:Conference papers,thesis:Thesis" | split: "," %}
+{% for t in types %}{% assign part = t | split: ":" %}{% assign group = d.entries | where: "type", part[0] %}{% if group.size > 0 %}
 <section>
-  <h2>{{ y.name }}</h2>
+  <h2>{{ part[1] }}</h2>
   <ul class="list pubs">
-  {% for e in y.items %}
+  {% assign years = group | group_by: "year" | sort: "name" | reverse %}{% for y in years %}{% for e in y.items %}
     <li>
       {% include publication.html entry=e %}
       <p class="links">
         {%- if e.doi and e.doi != "" %}<a href="https://doi.org/{{ e.doi | escape }}" target="_blank" rel="noopener">DOI</a> {% endif %}
         {%- if e.arxiv and e.arxiv != "" %}<a href="https://arxiv.org/abs/{{ e.arxiv | escape }}" target="_blank" rel="noopener">arXiv</a> {% endif %}
-        {%- if e.pdf and e.pdf != "" %}<a href="{{ '/assets/publications/' | append: e.pdf | relative_url }}" target="_blank" rel="noopener">PDF</a> {% endif %}
-        {%- if e.url and e.url != "" %}<a href="{{ e.url | escape }}" target="_blank" rel="noopener">Link</a>{% endif -%}
+        {%- if e.pdf and e.pdf != "" %}<a href="{% if e.pdf contains '://' %}{{ e.pdf | escape }}{% else %}{{ '/assets/publications/' | append: e.pdf | relative_url }}{% endif %}" target="_blank" rel="noopener">PDF</a> {% endif %}
+        {%- if e.url and e.url != "" %}<a href="{{ e.url | escape }}" target="_blank" rel="noopener">Web page</a>{% endif -%}
       </p>
     </li>
-  {% endfor %}
+  {% endfor %}{% endfor %}
   </ul>
 </section>
-{% else %}<p class="empty">No publications listed yet.</p>
-{% endfor %}
+{% endif %}{% endfor %}

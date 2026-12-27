@@ -29,7 +29,7 @@ math: true
     </div>
   </div>
   {% endfor %}
-  {% if s.publications %}{% assign years = site.data.publications.entries | group_by: "year" | sort: "name" | reverse %}{% for y in years %}{% for e in y.items %}
+  {% if s.publications %}{% assign years = site.data.publications.entries | where: "type", s.publications | group_by: "year" | sort: "name" | reverse %}{% for y in years %}{% for e in y.items %}
   <div class="entry">
     <p class="dates">{{ e.year }}</p>
     <div>{% include publication.html entry=e %}</div>

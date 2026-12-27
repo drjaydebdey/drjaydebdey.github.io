@@ -1,40 +1,70 @@
 # Scientific publications. Copy an entry to add another one.
-# The page sorts them by year, newest first. Only title and year are required.
-# The resume shows the same list, so each paper is written only once, here.
+# Each section is sorted by year, newest first.
+# The resume shows the same papers, so each one is written only once, here.
 
 # Your name exactly as it appears in the author lists. It is shown in bold.
 highlight: J. Dey
 
-# Optional links to your full profiles. A link with an empty url is hidden.
+# Optional links to other profiles. A link with an empty url is hidden.
 profiles:
   - name: ResearchGate
     url: https://www.researchgate.net/profile/Jaydeb-Dey-3
 
+# The metrics box at the top right of the Publications page.
+# These numbers do not update by themselves: copy new ones from each profile
+# and change the date. A number left empty ("") is hidden.
+metrics:
+  updated: 27 December 2026
+  sources:
+    - name: Google Scholar
+      url: https://scholar.google.com/citations?hl=en&user=65ea5PcAAAAJ
+      citations: "14"
+      h_index: "2"
+    - name: Web of Science
+      url: https://www.webofscience.com/wos/author/record/HJI-1034-2023
+      citations: ""
+      h_index: ""
+
 # Fields for each entry:
+#   type     journal, conference or thesis: the section it appears in
 #   title    <sub>2</sub> makes a subscript, and $$E = mc^2$$ makes an equation
+#   year     required, like type and title
 #   details  volume, issue, pages or article number
+#   note     an extra line, for example supervisors
 #   doi      for example 10.1000/xyz123
 #   arxiv    for example 2401.01234
-#   pdf      file name in assets/publications/
+#   pdf      file name in assets/publications/, or a full web address
 #   url      any other link
 entries:
-  - title: "Helical magnetic structure of epitaxial films of nanolaminated Mn<sub>2</sub>GaC MAX phase"
-    authors: J. Dey, E. Jedryka, R. Kalvig, et al.
+  - type: journal
+    title: "Helical magnetic structure of epitaxial films of nanolaminated Mn<sub>2</sub>GaC MAX phase"
+    authors: J. Dey, E. Jedryka, R. Kalvig, U. Wiedwald, M. Farle, J. Rosen, M. Wójcik
     venue: Physical Review B
     details: "108, 054413"
     year: 2023
     doi: "10.1103/PhysRevB.108.054413"
 
-  - title: "Non-collinear magnetic structure of the MAX phase Mn<sub>2</sub>GaC epitaxial films inferred from zero-field NMR study (CE-5:L05)"
-    authors: J. Dey, M. Wójcik, E. Jędryka, et al.
+  - type: journal
+    title: "Non-collinear magnetic structure of the MAX phase Mn<sub>2</sub>GaC epitaxial films inferred from zero-field NMR study (CE-5:L05)"
+    authors: J. Dey, M. Wójcik, E. Jędryka, R. Kalvig, U. Wiedwald, R. Salikhov, M. Farle, et al.
     venue: Ceramics International
     details: "49 (14, Part B), 24235–24238"
     year: 2023
     doi: "10.1016/j.ceramint.2022.11.265"
 
-  - title: "Magnetic properties of ultrathin as-deposited and annealed Ta/CoFeB/TaO<sub>x</sub> heterostructures"
+  - type: conference
+    title: "Magnetic properties of ultrathin as-deposited and annealed Ta/CoFeB/TaO<sub>x</sub> heterostructures"
     authors: J. Dey, S. R. Das, J. Sinha
     venue: "IOP Conference Series: Materials Science and Engineering"
     details: "1219 (1), 012007"
     year: 2022
     doi: "10.1088/1757-899X/1219/1/012007"
+
+  - type: thesis
+    title: "Magnetic order in nanolaminated MAX phases based on Mn<sub>2</sub>GaC - an NMR study"
+    authors: J. Dey
+    venue: "Ph.D. thesis, Institute of Physics, Polish Academy of Sciences, Warsaw"
+    year: 2025
+    note: "Supervisor: Marek Wójcik. Auxiliary supervisor: Roger Kalvig. Defended on 10 December 2025."
+    pdf: https://www.ifpan.edu.pl/images/nauka/Rozprawy_doktorskie/2025/mgr_Jaydeb_Dey/Dey-doktorat.pdf
+    url: https://www.ifpan.edu.pl/en/activities/doctoral-dissertations/2025/jaydeb-dey.html

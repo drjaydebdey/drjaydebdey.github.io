@@ -7,3 +7,4 @@
 <h3>{% if main != "" %}<a href="{{ main | escape }}" target="_blank" rel="noopener">{{ title }}</a>{% else %}{{ title }}{% endif %}</h3>
 {% if e.authors %}<p>{{ authors }}</p>{% endif %}
 {% if e.venue %}<p class="meta"><em>{{ e.venue | escape }}</em>{% if e.details %} {{ e.details | escape }}{% endif %} ({{ e.year }})</p>{% endif %}
+{% if e.note %}<p>{{ e.note | escape }}</p>{% endif %}
