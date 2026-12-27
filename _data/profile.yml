@@ -21,3 +21,6 @@ social:
     url: https://github.com/drjaydebdey
   - name: Email
     url: mailto:masterjaydeb@gmail.com
+
+# Shown at the end of every poem as "Email me at ...". Delete this line to hide it.
+poetry_email: dey.jaydeb@yahoo.com

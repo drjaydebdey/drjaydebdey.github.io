@@ -17,7 +17,7 @@ GitHub Pages builds this site from the files here. Every edit or upload you comm
 | Publications | Edit `_data/publications.yml`. PDFs go in `assets/publications/`. |
 | Gallery | Upload photos to `assets/gallery/`. They appear automatically. Captions go in `_data/captions.yml`. |
 | Travel diary | Add a file to `_travel/`, copying `sample-trip.md`. |
-| Poetry | Add a file to `_poetry/`, copying `sample-poem.md`. |
+| Poetry | Add a file to `_poetry/`, copying one of the poems there. `lang` is `en`, `hi` or `or` (Odia). Write a vertical bar with a backslash before it. The email line under each poem is `poetry_email` in `_data/profile.yml`. |
 | Physics notes | Add a file to `_notes/`, copying `sample-note.md`, or upload a PDF to `assets/notes/`. |
 | Colours | Edit the "Colours" block at the top of `assets/css/style.css`. The first set is the light theme and the second is the dark theme. |
 
