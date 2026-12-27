@@ -1,6 +1,6 @@
 # Site-wide settings. Personal details are in _data/profile.yml.
-title: Jaydeb
-description: Personal and professional site of Jaydeb
+title: Jaydeb Dey
+description: Jaydeb Dey, doctoral researcher in physics. Resume, publications, photos, travel, poetry and physics notes.
 lang: en
 
 collections:

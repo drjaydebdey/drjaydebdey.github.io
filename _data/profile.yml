@@ -1,20 +1,23 @@
 # The "About" panel shown on every page.
-name: Jaydeb
-about: Replace this line with one or two sentences about yourself.
+name: Jaydeb Dey
+about: >-
+  Doctoral researcher at the Institute of Physics, Polish Academy of Sciences,
+  in Warsaw. I study magnetic thin films with nuclear magnetic resonance.
 
 # Upload a photo to assets/images/ and put its file name here.
-photo: photo-placeholder.svg
+photo: jaydeb-dey.jpg
 
-quote: Replace this with a quote you like.
-quote_author: Author name
+# Write a quote between the marks to show it. An empty quote is hidden.
+quote: ""
+quote_author: ""
 
 # Add, remove or reorder links. A link with an empty url is hidden.
 social:
   - name: LinkedIn
-    url: https://www.linkedin.com/in/your-username
+    url: https://www.linkedin.com/in/jaydebdey/
+  - name: ResearchGate
+    url: https://www.researchgate.net/profile/Jaydeb-Dey-3
   - name: GitHub
-    url: https://github.com/your-username
-  - name: Instagram
-    url: https://www.instagram.com/your-username
+    url: https://github.com/drjaydebdey
   - name: Email
-    url: mailto:you@example.com
+    url: mailto:masterjaydeb@gmail.com

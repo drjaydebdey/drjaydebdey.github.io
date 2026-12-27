@@ -4,46 +4,110 @@
 # Clickable links work in two ways:
 #   1. "url:" makes the title of an entry clickable.
 #   2. [text](https://address) works inside any summary, point or item.
+# <sub>2</sub> makes a subscript and <sup>55</sup> makes a superscript.
 
-headline: Your job title or field
+headline: Doctoral Researcher in Physics, M.Sc.
 summary: >-
-  Replace this with a short professional summary. Links work here too, for example
-  [your organisation](https://example.com).
+  Research on the low-temperature magnetic structure of nanolaminated Mn<sub>2</sub>GaC
+  MAX phase thin films, studied by nuclear magnetic resonance (NMR).
 
 sections:
-  - title: Experience
-    entries:
-      - title: Job title
-        place: Organisation
-        url: https://example.com
-        dates: 2024 – present
-        points:
-          - Describe one result you achieved, with a [link to it](https://example.com).
-          - Describe a second result.
-      - title: Earlier job title
-        place: Earlier organisation
-        url: https://example.com
-        dates: 2021 – 2024
-        points:
-          - Describe what you were responsible for.
-
   - title: Education
     entries:
-      - title: Degree and subject
-        place: University
-        url: https://example.com
-        dates: 2017 – 2021
-        summary: Thesis title, with a [link to the thesis](https://example.com).
+      - title: Ph.D. in Physics
+        place: Institute of Physics, Polish Academy of Sciences, Warsaw, Poland
+        url: https://www.ifpan.edu.pl
+        dates: 2020 – present
+        summary: NMR Lab, Division of Physics of Magnetism
+      - title: M.Sc. in Physics
+        place: SRM Institute of Science and Technology, Tamil Nadu, India
+        url: https://www.srmist.edu.in
+        dates: 2018 – 2020
+        summary: Department of Science and Humanities
+        points:
+          - "Overall CGPA: 9.56 / 10"
+          - "Minor: structure and properties of materials, thin film synthesis"
+      - title: B.Sc. in Physics
+        place: Rajdhani Degree College, Utkal University, Odisha, India
+        dates: 2014 – 2017
+        summary: Department of Physics
+        points:
+          - "Honors percentage: 75%"
+          - "Aggregate percentage: 68.83%"
+          - "Honors: Physics. Major: Mathematics. Minor: Chemistry"
 
-  - title: Projects
+  - title: Research experience
     entries:
-      - title: Project title
-        url: https://example.com
-        dates: "2025"
-        summary: One sentence on what it is and why it matters.
+      - title: Doctoral Researcher
+        place: Division of Physics of Magnetism, Institute of Physics, Polish Academy of Sciences
+        url: https://www.ifpan.edu.pl
+        dates: 2020 – present
+        summary: "**Project:** Magnetic structure of Mn<sub>2</sub>GaC nanolaminated MAX phase thin film: NMR study"
+        points:
+          - "Supervisor: Dr. hab. Marek Wojcik"
+          - Determining the low-temperature magnetic structure of nanolaminated Mn<sub>2</sub>GaC, an M<sub>n+1</sub>AX<sub>n</sub> (MAX) phase thin film, by nuclear magnetic resonance.
+          - Providing a magnetic structural model for the Mn<sub>2</sub>GaC MAX phase.
+      - title: Master Student
+        place: Department of Physics, SRM Institute of Science and Technology
+        url: https://www.srmist.edu.in
+        dates: 2018 – 2020
+        summary: "**Project:** Scanning probe studies of ferromagnetic thin films"
+        points:
+          - "Supervisor: Dr. Jaivardhan Sinha"
+          - Studied the ferromagnetic properties of ultrathin as-deposited and annealed TaO<sub>x</sub>/CoFeB/Ta.
+          - Characterization techniques included X-ray diffraction, scanning electron microscopy, vibrating sample magnetometry and atomic force microscopy.
+
+  # This section is filled in from _data/publications.yml.
+  - title: Publications
+    publications: true
+
+  - title: Conferences and workshops
+    entries:
+      - title: European School of Magnetism (ESM)
+        place: La Cristalera, Spain
+        dates: "2023"
+        summary: "**Poster:** Helical magnetic structure of epitaxial films of nanolaminated Mn<sub>2</sub>GaC MAX phase"
+      - title: Joint European Magnetic Symposia (JEMS)
+        place: Madrid, Spain
+        dates: "2023"
+        summary: "**Contributed talk:** Helical magnetic structure in nanolaminated Mn<sub>2</sub>GaC film (MAX phase compound)"
+      - title: Zakopane School of Physics
+        place: Zakopane, Poland
+        dates: "2023"
+        summary: "**Contributed talk:** Low temperature spin arrangement in Mn<sub>2</sub>GaC MAX phase film studied by nuclear magnetic resonance"
+      - title: Annual reporting session, Institute of Physics, Polish Academy of Sciences
+        place: Warsaw, Poland
+        dates: "2023"
+        summary: "**Poster:** <sup>55</sup>Mn NMR investigations on Mn<sub>2</sub>GaC nanolaminated thin film"
+      - title: Joint European Magnetic Symposia (JEMS)
+        place: Warsaw, Poland
+        dates: "2022"
+        summary: "**Poster:** <sup>55</sup>Mn NMR investigations on Mn<sub>2</sub>GaC nanolaminated thin film"
+      - title: International Conference on Nanoscience and Nanotechnology (ICONN)
+        place: Chennai, India
+        dates: "2021"
+        summary: "**Poster:** Magnetic properties of ultrathin as-deposited and annealed Ta/CoFeB/TaO<sub>x</sub> heterostructures"
+      - title: Advanced Functional Materials and Devices (AFMO)
+        place: Chennai, India
+        dates: "2019"
+        summary: "**Participant:** research on functional materials and characterization techniques such as atomic force microscopy and high-resolution transmission electron microscopy"
 
   - title: Skills
     items:
-      - "**Programming:** list languages and tools"
-      - "**Laboratory:** list methods and instruments"
-      - "**Languages:** list spoken languages"
+      - "**Languages:** English (fluent), Odia (native), Hindi (fluent)"
+      - "**Coding:** Python (intermediate), LaTeX"
+      - "**Software:** Origin, gnuplot"
+      - "**Other:** academic research, teaching, training, LaTeX typesetting and publishing"
+
+  - title: Academic achievements
+    entries:
+      - title: 19 out of 20 in the doctoral mid-term evaluation
+        place: Institute of Physics, Polish Academy of Sciences
+        dates: "2022"
+        summary: Committee evaluation after the second year of doctoral school.
+      - title: Among the top 2 students in the department, M.Sc. Physics
+        place: SRM Institute of Science and Technology
+        dates: "2020"
+      - title: Rank 2021 in JAM (Joint Admission Test for M.Sc.)
+        dates: "2018"
+        summary: An all-India entrance exam.

@@ -1,0 +1,9 @@
+{%- assign e = include.entry -%}
+{%- assign me = site.data.publications.highlight | escape -%}
+{%- assign authors = e.authors | escape -%}
+{%- if me != "" -%}{%- capture bold -%}<strong>{{ me }}</strong>{%- endcapture -%}{%- assign authors = authors | replace: me, bold -%}{%- endif -%}
+{%- capture main -%}{% if e.doi and e.doi != "" %}https://doi.org/{{ e.doi }}{% elsif e.url and e.url != "" %}{{ e.url }}{% elsif e.arxiv and e.arxiv != "" %}https://arxiv.org/abs/{{ e.arxiv }}{% endif %}{%- endcapture -%}
+{%- assign title = e.title | markdownify | remove: '<p>' | remove: '</p>' | strip -%}
+<h3>{% if main != "" %}<a href="{{ main | escape }}" target="_blank" rel="noopener">{{ title }}</a>{% else %}{{ title }}{% endif %}</h3>
+{% if e.authors %}<p>{{ authors }}</p>{% endif %}
+{% if e.venue %}<p class="meta"><em>{{ e.venue | escape }}</em>{% if e.details %} {{ e.details | escape }}{% endif %} ({{ e.year }})</p>{% endif %}

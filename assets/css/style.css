@@ -36,12 +36,14 @@ h2{font-size:1.6rem;font-weight:700}
 h3{font-size:1.2rem;font-weight:700}
 p{margin:0 0 .8em}
 ul{padding-left:1.1em}
+sub,sup{font-size:.72em;line-height:0;font-variant-numeric:lining-nums}
+a sub,a sup{display:inline-block;line-height:1;margin-bottom:-.3em}
 .skip{position:absolute;left:-999px}
 .skip:focus{left:1rem;top:1rem;z-index:20;background:var(--paper);padding:.5rem 1rem}
 .meta{color:var(--muted);font-size:1rem}
 
 /* About panel */
-.about{background:var(--panel);color:var(--panel-ink);padding:1.25rem;display:grid;grid-template-columns:88px minmax(0,1fr);gap:1rem;align-items:center}
+.about{background:var(--panel);color:var(--panel-ink);padding:1.25rem;display:grid;grid-template-columns:88px minmax(0,1fr);gap:1rem;align-items:start}
 .about a{color:inherit}
 .about-title{display:none}
 .photo{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px;display:block}
@@ -74,7 +76,7 @@ main>section,.resume section{margin-top:2.5rem}
 /* Resume */
 .page-head{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;align-items:flex-start}
 .headline{font-size:1.25rem;color:var(--muted);margin:.3rem 0 0}
-.print-name{display:none}
+.print-name,.print-links{display:none}
 .summary{max-width:65ch;margin-top:1.25rem;font-size:1.2rem}
 .button,.controls button{font:700 1rem var(--text);color:var(--accent);background:none;border:1px solid currentColor;border-radius:6px;padding:.65rem 1rem;cursor:pointer}
 .button:hover{background:var(--accent);color:var(--paper)}
@@ -84,6 +86,7 @@ main>section,.resume section{margin-top:2.5rem}
 .entry p,.entry li,.items li{max-width:65ch}
 .entry ul{margin:.4rem 0 0}
 .entry h3+p{margin-top:.3rem}
+.entry h3~p{margin-bottom:.15rem}
 .items{list-style:none;padding:0;margin:1rem 0 0}
 .items li{margin-bottom:.35rem}
 
@@ -160,6 +163,8 @@ main>section,.resume section{margin-top:2.5rem}
   main{padding:0;max-width:none}
   .resume h1{display:none}
   .print-name{display:block;font:700 24pt/1.1 var(--display);margin:0}
+  .print-links{display:flex;gap:5mm;margin:3pt 0 0}
+  .meta{font-size:9.5pt}
   .headline,.summary{font-size:12pt}
   .resume section{margin-top:14pt}
   .resume h2{font-size:14pt;break-after:avoid}

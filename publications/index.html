@@ -13,13 +13,8 @@ math: true
   <h2>{{ y.name }}</h2>
   <ul class="list pubs">
   {% for e in y.items %}
-    {%- capture main -%}{% if e.doi and e.doi != "" %}https://doi.org/{{ e.doi }}{% elsif e.url and e.url != "" %}{{ e.url }}{% elsif e.arxiv and e.arxiv != "" %}https://arxiv.org/abs/{{ e.arxiv }}{% endif %}{%- endcapture -%}
-    {%- assign authors = e.authors | escape -%}
-    {%- if d.highlight and d.highlight != "" -%}{%- assign me = d.highlight | escape -%}{%- capture bold -%}<strong>{{ me }}</strong>{%- endcapture -%}{%- assign authors = authors | replace: me, bold -%}{%- endif %}
     <li>
-      <h3>{% if main != "" %}<a href="{{ main | escape }}" target="_blank" rel="noopener">{{ e.title | escape }}</a>{% else %}{{ e.title | escape }}{% endif %}</h3>
-      {% if e.authors %}<p>{{ authors }}</p>{% endif %}
-      {% if e.venue %}<p class="meta"><em>{{ e.venue | escape }}</em>{% if e.details %} {{ e.details | escape }}{% endif %} ({{ e.year }})</p>{% endif %}
+      {% include publication.html entry=e %}
       <p class="links">
         {%- if e.doi and e.doi != "" %}<a href="https://doi.org/{{ e.doi | escape }}" target="_blank" rel="noopener">DOI</a> {% endif %}
         {%- if e.arxiv and e.arxiv != "" %}<a href="https://arxiv.org/abs/{{ e.arxiv | escape }}" target="_blank" rel="noopener">arXiv</a> {% endif %}

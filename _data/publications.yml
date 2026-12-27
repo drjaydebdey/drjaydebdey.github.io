@@ -1,29 +1,40 @@
 # Scientific publications. Copy an entry to add another one.
 # The page sorts them by year, newest first. Only title and year are required.
+# The resume shows the same list, so each paper is written only once, here.
 
 # Your name exactly as it appears in the author lists. It is shown in bold.
-highlight: Your Name
+highlight: J. Dey
 
 # Optional links to your full profiles. A link with an empty url is hidden.
 profiles:
-  - name: Google Scholar
-    url: https://scholar.google.com
-  - name: ORCID
-    url: https://orcid.org
+  - name: ResearchGate
+    url: https://www.researchgate.net/profile/Jaydeb-Dey-3
 
+# Fields for each entry:
+#   title    <sub>2</sub> makes a subscript, and $$E = mc^2$$ makes an equation
+#   details  volume, issue, pages or article number
+#   doi      for example 10.1000/xyz123
+#   arxiv    for example 2401.01234
+#   pdf      file name in assets/publications/
+#   url      any other link
 entries:
-  - title: "Sample article title"
-    authors: Your Name, First Coauthor, Second Coauthor
-    venue: Journal name
-    details: 12, 345–350          # volume, pages or article number
-    year: 2026
-    doi: ""                       # for example 10.1000/xyz123
-    arxiv: ""                     # for example 2401.01234
-    pdf: ""                       # file name in assets/publications/
-    url: https://example.com      # any other link
+  - title: "Helical magnetic structure of epitaxial films of nanolaminated Mn<sub>2</sub>GaC MAX phase"
+    authors: J. Dey, E. Jedryka, R. Kalvig, et al.
+    venue: Physical Review B
+    details: "108, 054413"
+    year: 2023
+    doi: "10.1103/PhysRevB.108.054413"
 
-  - title: "Sample conference paper, with an equation such as $$E = mc^2$$"
-    authors: First Coauthor, Your Name
-    venue: Conference name
-    year: 2025
-    url: https://example.com
+  - title: "Non-collinear magnetic structure of the MAX phase Mn<sub>2</sub>GaC epitaxial films inferred from zero-field NMR study (CE-5:L05)"
+    authors: J. Dey, M. Wójcik, E. Jędryka, et al.
+    venue: Ceramics International
+    details: "49 (14, Part B), 24235–24238"
+    year: 2023
+    doi: "10.1016/j.ceramint.2022.11.265"
+
+  - title: "Magnetic properties of ultrathin as-deposited and annealed Ta/CoFeB/TaO<sub>x</sub> heterostructures"
+    authors: J. Dey, S. R. Das, J. Sinha
+    venue: "IOP Conference Series: Materials Science and Engineering"
+    details: "1219 (1), 012007"
+    year: 2022
+    doi: "10.1088/1757-899X/1219/1/012007"
