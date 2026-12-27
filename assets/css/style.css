@@ -19,10 +19,10 @@
   --display:'Alegreya',Georgia,serif; --text:'Alegreya Sans',system-ui,sans-serif;
   color-scheme:light;
 }
-@media (prefers-color-scheme:dark){:root{
+:root[data-theme=dark]{
   --ink:#e6e9f7; --muted:#a3acd0; --paper:#11152a; --rule:#2e3660;
   --accent:#a9b8ff; --panel:#1b2563; color-scheme:dark;
-}}
+}
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--paper);color:var(--ink);font:400 1.125rem/1.55 var(--text)}
@@ -56,6 +56,23 @@ a:has(sub){text-underline-offset:.32em}
 .quote cite{font-style:normal;color:var(--panel-muted);font-size:1rem}
 .social{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:0 1.25rem}
 .social a{display:inline-block;padding:.55rem 0}
+
+/* Notch that closes the About panel, and reopens it as the word "About" */
+.notch,.theme{font:700 1.1rem/1 var(--display);color:var(--panel-ink);background:rgb(255 255 255/.14);border:0;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.notch:hover,.theme:hover{background:rgb(255 255 255/.26)}
+.notch svg,.theme svg{width:1.35rem;height:1.35rem;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.notch{grid-column:1/-1;justify-self:start;min-width:4.5rem;height:2.5rem;margin-top:-1.25rem;padding:0 1rem;border-radius:0 0 10px 10px}
+.notch svg{transform:rotate(90deg)}
+.notch span{display:none}
+[data-about=closed] .notch span{display:inline}
+[data-about=closed] .notch svg,[data-about=closed] .about>:not(.notch){display:none}
+[data-about=closed] .about{padding-bottom:.5rem}
+
+/* Day and night button: shows a moon by day and a sun by night */
+.shell{position:relative}
+.theme{position:absolute;top:0;right:1.25rem;z-index:11;width:3rem;height:2.5rem;border-radius:0 0 10px 10px}
+.sun,[data-theme=dark] .moon{display:none}
+[data-theme=dark] .sun{display:block}
 
 /* Tabs */
 .tabs{position:sticky;top:0;z-index:10;background:var(--paper);border-bottom:1px solid var(--rule)}
@@ -146,6 +163,13 @@ main>section,.resume section{margin-top:2.5rem}
 }
 @media (min-width:960px){
   .shell{display:grid;grid-template-columns:18rem minmax(0,1fr);min-height:100vh}
+  [data-about=closed] .shell{grid-template-columns:3.25rem minmax(0,1fr)}
+  .notch{align-self:center;height:2rem;margin-top:-2rem}
+  .notch svg{transform:none}
+  [data-about=closed] .about{padding:0}
+  [data-about=closed] .notch{align-self:stretch;min-width:0;height:8rem;margin:0;padding:0;font-size:1.3rem;writing-mode:vertical-rl;transform:rotate(180deg);border-radius:10px 10px 0 0}
+  .theme{position:fixed;top:.85rem;right:1.5rem;width:2.75rem;height:2.75rem;border-radius:50%;color:var(--accent);background:none}
+  .theme:hover{background:var(--rule)}
   .about{display:flex;flex-direction:column;align-items:stretch;gap:1.5rem;padding:2rem 1.75rem;position:sticky;top:0;height:100vh;overflow-y:auto}
   .about>*{flex-shrink:0}
   .about-title{display:block;padding-bottom:.6rem;border-bottom:1px solid rgb(255 255 255/.3)}
@@ -164,11 +188,11 @@ main>section,.resume section{margin-top:2.5rem}
 
 /* "Save as PDF" prints only the resume; its links stay clickable. */
 @media print{
-  :root{--ink:#111;--muted:#444;--paper:#fff;--rule:#bbb;--accent:#22318a;color-scheme:light}
+  :root,:root[data-theme]{--ink:#111;--muted:#444;--paper:#fff;--rule:#bbb;--accent:#22318a;color-scheme:light}
   @page{margin:16mm}
   body{font-size:10.5pt}
-  .about,.tabs,.button,.skip{display:none!important}
-  .shell{display:block}
+  .about,.tabs,.button,.skip,.theme{display:none!important}
+  .shell{display:block!important}
   main{padding:0;max-width:none}
   .resume h1{display:none}
   .print-name{display:block;font:700 24pt/1.1 var(--display);margin:0}

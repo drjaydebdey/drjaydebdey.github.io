@@ -19,7 +19,7 @@ GitHub Pages builds this site from the files here. Every edit or upload you comm
 | Travel diary | Add a file to `_travel/`, copying `sample-trip.md`. |
 | Poetry | Add a file to `_poetry/`, copying `sample-poem.md`. |
 | Physics notes | Add a file to `_notes/`, copying `sample-note.md`, or upload a PDF to `assets/notes/`. |
-| Colours | Edit the top of the "Colours" block in `assets/css/style.css`. |
+| Colours | Edit the "Colours" block at the top of `assets/css/style.css`. The first set is the light theme and the second is the dark theme. |
 
 To remove something, delete its file. Delete the sample files once you have your own.
 

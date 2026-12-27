@@ -1,3 +1,27 @@
+// Remember a choice for the next page. Private windows may refuse to store it.
+const save = (key, value) => { try { localStorage.setItem(key, value); } catch (e) {} };
+const root = document.documentElement;
+
+// Day and night button. Until it is used, the site follows the device setting.
+document.querySelector('[data-theme-toggle]').addEventListener('click', () => {
+  root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+  save('theme', root.dataset.theme);
+});
+
+// Notch: closes and reopens the About panel.
+const notch = document.querySelector('[data-about-toggle]');
+const labelNotch = () => {
+  const open = root.dataset.about !== 'closed';
+  notch.setAttribute('aria-expanded', open);
+  notch.setAttribute('aria-label', open ? 'Close About panel' : 'Open About panel');
+};
+labelNotch();
+notch.addEventListener('click', () => {
+  root.dataset.about = root.dataset.about === 'closed' ? 'open' : 'closed';
+  save('about', root.dataset.about);
+  labelNotch();
+});
+
 // Resume: "Save as PDF" opens the browser's print window.
 document.querySelector('[data-print]')?.addEventListener('click', () => window.print());
 
