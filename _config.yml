@@ -1,12 +1,12 @@
 # Site-wide settings. Personal details are in _data/profile.yml.
 title: Jaydeb Dey
-description: Jaydeb Dey, physicist. Resume, publications, photos, travel, poetry and physics notes.
+description: Jaydeb Dey, physicist. Resume, publications, photos, thoughts, poetry and physics notes.
 lang: en
 
 collections:
-  travel:
+  thoughts:
     output: true
-    permalink: /blogs/travel/:name/
+    permalink: /blogs/thoughts/:name/
   poetry:
     output: true
     permalink: /blogs/poetry/:name/
@@ -15,7 +15,7 @@ collections:
     permalink: /notes/:name/
 
 defaults:
-  - scope: { path: "", type: travel }
+  - scope: { path: "", type: thoughts }
     values: { layout: post, section: blogs }
   - scope: { path: "", type: poetry }
     values: { layout: post, section: blogs, poem: true }

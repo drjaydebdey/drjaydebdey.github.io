@@ -3,7 +3,7 @@ layout: default
 ---
 <article class="post{% if page.poem %} poem{% endif %}">
   <header>
-    {% if page.collection == 'travel' %}<a class="back" href="{{ '/blogs/travel/' | relative_url }}">Travel diary</a>
+    {% if page.collection == 'thoughts' %}<a class="back" href="{{ '/blogs/thoughts/' | relative_url }}">Thoughts</a>
     {% elsif page.collection == 'poetry' %}<a class="back" href="{{ '/blogs/poetry/' | relative_url }}">Poetry</a>
     {% else %}<a class="back" href="{{ '/notes/' | relative_url }}">Physics notes</a>{% endif %}
     <h1{% if page.lang %} lang="{{ page.lang }}"{% endif %}>{{ page.title | escape }}</h1>

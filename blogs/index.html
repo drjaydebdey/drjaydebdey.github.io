@@ -4,8 +4,8 @@ title: Blogs
 section: blogs
 ---
 <h1>Blogs</h1>
-<section><h2><a href="{{ '/blogs/travel/' | relative_url }}">Travel diary</a></h2>
-{% include post-list.html posts=site.travel empty="No travel entries yet." %}</section>
+<section><h2><a href="{{ '/blogs/thoughts/' | relative_url }}">Thoughts</a></h2>
+{% include post-list.html posts=site.thoughts empty="No thoughts yet." %}</section>
 <section><h2><a href="{{ '/blogs/poetry/' | relative_url }}">Poetry</a></h2>
 {% include post-list.html posts=site.poetry limit=5 empty="No poems yet." %}
 {% if site.poetry.size > 5 %}<p class="more"><a href="{{ '/blogs/poetry/' | relative_url }}">See all {{ site.poetry.size }} poems</a></p>{% endif %}</section>

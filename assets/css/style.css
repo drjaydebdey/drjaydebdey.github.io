@@ -148,7 +148,12 @@ main>section,.resume section{margin-top:2.5rem}
 .poem .prose .aside{font:400 1.125rem/1.6 var(--text);color:var(--muted)}
 .poem .prose:lang(hi) p,.poem .prose:lang(or) p{font-size:1.2rem;line-height:1.85}
 .poem h1:lang(hi),.poem h1:lang(or),.list a:lang(hi),.list a:lang(or){line-height:1.5}
-.contact{margin:2.5rem 0 0;padding-top:1rem;border-top:1px solid var(--rule);max-width:65ch}
+/* Poems and the list of poems sit in the middle of the page */
+main:has(.poem,.poems){margin-inline:auto}
+.poem,.poems{text-align:center}
+.poem .prose,.poem .contact,.poems .list{margin-inline:auto}
+.poem .prose .aside{text-wrap:balance}
+.contact{margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--rule);max-width:65ch}
 .more{margin-top:1rem}
 .katex-display{overflow-x:auto;overflow-y:hidden;padding:.25rem 0}
 

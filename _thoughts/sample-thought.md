@@ -1,7 +1,6 @@
 ---
-title: Sample travel entry
+title: Sample thought
 date: 2026-12-22
-place: City, Country
 summary: Copy this file to write a real entry, then delete it.
 ---
 
