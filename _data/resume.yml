@@ -6,10 +6,11 @@
 #   2. [text](https://address) works inside any summary, point or item.
 # <sub>2</sub> makes a subscript and <sup>55</sup> makes a superscript.
 
-headline: Ph.D. in Physics
+headline: Postdoctoral Researcher in Physics, Ph.D.
 summary: >-
-  Research on the low-temperature magnetic structure of nanolaminated Mn<sub>2</sub>GaC
-  MAX phase thin films, studied by nuclear magnetic resonance (NMR).
+  Physicist working on magnetic materials and magnetic multilayers. Doctoral research
+  on the low-temperature magnetic structure of nanolaminated Mn<sub>2</sub>GaC MAX phase
+  thin films, studied by nuclear magnetic resonance (NMR).
 
 sections:
   - title: Education
@@ -17,15 +18,15 @@ sections:
       - title: Ph.D. in Physics
         place: Institute of Physics, Polish Academy of Sciences, Warsaw, Poland
         url: https://www.ifpan.edu.pl
-        dates: 2020 – 2025
+        dates: Dec 2020 – Dec 2025
         summary: NMR Lab, Division of Physics of Magnetism
         points:
           - "Thesis: [Magnetic order in nanolaminated MAX phases based on Mn<sub>2</sub>GaC - an NMR study](https://www.ifpan.edu.pl/en/activities/doctoral-dissertations/2025/jaydeb-dey.html)"
       - title: M.Sc. in Physics
-        place: SRM Institute of Science and Technology, Tamil Nadu, India
+        place: SRM Institute of Science and Technology, Chennai, India
         url: https://www.srmist.edu.in
-        dates: 2018 – 2020
-        summary: Department of Science and Humanities
+        dates: Jul 2018 – May 2020
+        summary: Faculty of Science and Humanities
         points:
           - "Overall CGPA: 9.56 / 10"
           - "Minor: structure and properties of materials, thin film synthesis"
@@ -40,10 +41,18 @@ sections:
 
   - title: Research experience
     entries:
+      - title: Postdoctoral Researcher
+        place: Department of Magnetism, IM2NP, Aix-Marseille Université, Marseille, France
+        url: https://www.im2np.fr/fr/equipe-magnetisme-mag
+        dates: Jun 2026 – present
+      - title: Physicist
+        place: Division of Physics of Magnetism, Institute of Physics, Polish Academy of Sciences, Warsaw, Poland
+        url: https://www.ifpan.edu.pl/en/institute/scientific-divisions/division-of-physics-of-magnetism/on3-2-group-of-spectroscopy-and-thermal-properties-of-magnetic-materials/group.html
+        dates: Dec 2024 – May 2026
       - title: Doctoral Researcher
-        place: Division of Physics of Magnetism, Institute of Physics, Polish Academy of Sciences
-        url: https://www.ifpan.edu.pl
-        dates: 2020 – 2025
+        place: Division of Physics of Magnetism, Institute of Physics, Polish Academy of Sciences, Warsaw, Poland
+        url: https://www.ifpan.edu.pl/en/institute/scientific-divisions/division-of-physics-of-magnetism/on3-2-group-of-spectroscopy-and-thermal-properties-of-magnetic-materials/group.html
+        dates: Dec 2020 – Dec 2025
         summary: "**Project:** Magnetic structure of Mn<sub>2</sub>GaC nanolaminated MAX phase thin film: NMR study"
         points:
           - "Supervisor: Dr. hab. Marek Wojcik"
@@ -96,8 +105,9 @@ sections:
         dates: "2019"
         summary: "**Participant:** research on functional materials and characterization techniques such as atomic force microscopy and high-resolution transmission electron microscopy"
 
-  - title: Skills
+  - title: Research interests and skills
     items:
+      - "**Research interests:** magnetic materials, magnetic multilayers, nuclear magnetic resonance (NMR)"
       - "**Languages:** English (fluent), Odia (native), Hindi (fluent)"
       - "**Coding:** Python (intermediate), LaTeX"
       - "**Software:** Origin, gnuplot"

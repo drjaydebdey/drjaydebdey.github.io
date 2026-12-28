@@ -9,6 +9,8 @@ highlight: J. Dey
 profiles:
   - name: ResearchGate
     url: https://www.researchgate.net/profile/Jaydeb-Dey-3
+  - name: ORCID
+    url: https://orcid.org/0000-0002-6886-4142
 
 # The metrics box at the top right of the Publications page.
 # These numbers do not update by themselves: copy new ones from each profile

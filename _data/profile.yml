@@ -1,8 +1,9 @@
 # The "About" panel shown on every page.
 name: Jaydeb Dey
 about: >-
-  Physicist with a Ph.D. from the Institute of Physics, Polish Academy of
-  Sciences, Warsaw. I study magnetic thin films with nuclear magnetic resonance.
+  Postdoctoral researcher at IM2NP, Aix-Marseille Université, in Marseille.
+  I work on magnetic materials and hold a Ph.D. from the Institute of Physics,
+  Polish Academy of Sciences, Warsaw.
 
 # Upload a photo to assets/images/ and put its file name here.
 photo: jaydeb-dey.jpg
@@ -17,6 +18,8 @@ social:
     url: https://www.linkedin.com/in/jaydebdey/
   - name: ResearchGate
     url: https://www.researchgate.net/profile/Jaydeb-Dey-3
+  - name: ORCID
+    url: https://orcid.org/0000-0002-6886-4142
   - name: GitHub
     url: https://github.com/drjaydebdey
   - name: Email
